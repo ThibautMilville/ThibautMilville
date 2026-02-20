@@ -35,8 +35,9 @@
 
 ### 🚀 **Professional Journey**
 -   **SNCF Voyageurs (French National Railway Company):** Developed and maintained internal applications, contributing to the modernization of critical operational tools.
--   **Ultra Times (Open Source):** Actively contributed to an open-source project on the Ultra blockchain, helping build tools for the ecosystem.
 -   **Black Ice Studios:** Collaborated on the development of an innovative Web3 game, working on core mechanics and blockchain integration.
+-   **CLOAK (cloak.today):** Led the frontend development of a privacy-focused Web3 platform and dApp using Next.js, TypeScript, and Tailwind, translating zero-knowledge blockchain concepts into clear, production-ready user experiences for shielded transactions and integrated DeFi features.
+-   **Ultra Times (Open Source):** Actively contributed to an open-source project on the Ultra blockchain, helping build tools for the ecosystem.
 
 ### 🤝 **Let's Collaborate**
 I am always open to collaboration and challenging new opportunities. I speak professional English and am willing to relocate worldwide for the right project. Let's build something great together!
