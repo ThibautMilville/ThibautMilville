@@ -1,11 +1,11 @@
-<div align="center">
+<div align="center" width="100%">
 
 # Hi 👋, I'm Thibaut Milville
 
 ### AI Engineer | Agentic AI & Enterprise AI Solutions
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=21&duration=3500&pause=1000&center=true&vCenter=true&width=600&lines=AI+Engineer+%40+UX4MATION;Agentic+AI+%26+LLM+Applications;AI+Agents+%26+Intelligent+Automation;Building+Practical+AI+Solutions" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=21&duration=3500&pause=1000&center=true&vCenter=true&width=1000&lines=AI+Engineer+%40+UX4MATION;Agentic+AI+%26+LLM+Applications;AI+Agents+%26+Intelligent+Automation;Building+Practical+AI+Solutions" alt="Typing SVG" width="100%" />
 </a>
 
 <br />
@@ -109,12 +109,18 @@ I'm particularly interested in **AI agents, RAG, orchestration, evaluation, and 
 
 ---
 
-### 🎓 Certifications
+### 🎓 Certifications & Languages
 
-- Microsoft Certified: AI Agent Builder Associate
-- Microsoft Certified: Azure Fundamentals (AZ-900)
-- Microsoft Certified: Azure AI Fundamentals (AI-900)
-- LPI Linux Essentials
+| Certification | Issuer |
+| :--- | :--- |
+| **AI Agent Builder Associate (AB-620)** | Microsoft |
+| **AWS Certified AI Practitioner** | Amazon Web Services |
+| **AWS Certified Cloud Practitioner** | Amazon Web Services |
+| **Azure Fundamentals (AZ-900)** | Microsoft |
+| **Azure AI Fundamentals (AI-900)** | Microsoft |
+| **Linux Essentials** | Linux Professional Institute (LPI) |
+| **TOEIC Listening & Reading — 965/990** | ETS Global |
+
 
 ---
 
@@ -122,4 +128,4 @@ I'm particularly interested in **AI agents, RAG, orchestration, evaluation, and 
 
 I'm always interested in meaningful AI projects, emerging technologies, and exchanging ideas with people building practical AI solutions.
 
-Feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/thibaut-milville/) or reach out by [email](mailto:tmilville.pro@gmail.com)!
+Feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/thibaut-milville/), [Telegram](https://t.me/Thybow), or by [email](mailto:tmilville.pro@gmail.com)!
