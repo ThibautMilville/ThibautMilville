@@ -2,16 +2,19 @@
 
 # Hi 👋, I'm Thibaut Milville
 
-### AI Engineer & Full-Stack Software Engineer
+### AI Engineer | Agentic AI & Enterprise AI Solutions
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=21&duration=3500&pause=1000&center=true&vCenter=true&width=600&lines=AI+Engineer+%40+UX4MATION;Full-Stack+Software+Engineer;Building+AI-Powered+Solutions;Curious+Mind%2C+Always+Learning" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=21&duration=3500&pause=1000&center=true&vCenter=true&width=600&lines=AI+Engineer+%40+UX4MATION;Agentic+AI+%26+LLM+Applications;AI+Agents+%26+Intelligent+Automation;Building+Practical+AI+Solutions" alt="Typing SVG" />
 </a>
 
 <br />
 
 <a href="https://www.linkedin.com/in/thibaut-milville/">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://t.me/YOUR_TELEGRAM_USERNAME">
+  <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
 </a>
 <a href="mailto:tmilville.pro@gmail.com">
   <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
@@ -21,15 +24,13 @@
 
 ---
 
-### 👨‍💻 About Me
+### 🤖 About Me
 
-I'm a **French AI Engineer and Full-Stack Software Engineer**, currently working at **UX4MATION**.
+I'm an **AI Engineer at UX4MATION**, focused on **agentic AI, large language models, and intelligent automation**.
 
-I enjoy building software that solves real-world problems, from enterprise applications and web platforms to AI-powered tools and intelligent workflows.
+I enjoy transforming complex challenges into useful AI-powered solutions, from agent workflows and LLM integrations to enterprise applications. My background in full-stack development helps me bridge AI capabilities with reliable, user-friendly products.
 
-My background spans **full-stack development, software architecture, Web3, and AI engineering**, with experience across both corporate environments and independent projects.
-
-I'm particularly interested in **Agentic AI, LLM integrations, developer tools, and building products that make a meaningful impact**.
+I'm particularly interested in **AI agents, RAG, orchestration, evaluation, and practical enterprise AI adoption**. I value curiosity, continuous learning, and building technology that makes a meaningful difference.
 
 ---
 
@@ -38,9 +39,9 @@ I'm particularly interested in **Agentic AI, LLM integrations, developer tools, 
 **🤖 UX4MATION — AI Engineer**  
 *Dec 2026 – Present*
 
-- Working on AI engineering and enterprise AI solutions.
-- Exploring the integration of LLMs, AI agents, and intelligent automation into business workflows.
-- Combining software engineering with a product-oriented approach to deliver practical solutions.
+- Focused on AI use cases and enterprise AI solutions.
+- Working with LLM-powered workflows, AI agents, and intelligent automation.
+- Bringing an engineering and product mindset to practical AI integration.
 
 **🚆 SNCF Voyageurs — Software Engineer**  
 *Sep 2023 – Sep 2026*
@@ -72,9 +73,9 @@ I'm particularly interested in **Agentic AI, LLM integrations, developer tools, 
 
 ---
 
-### 🛠️ Tech Stack
+### 🧠 AI Focus & Technical Stack
 
-**AI & Automation**
+**AI Engineering & Automation**
 
 ![AI](https://img.shields.io/badge/AI_Engineering-412991?style=flat-square)
 ![LLMs](https://img.shields.io/badge/LLMs-5B5B5B?style=flat-square)
@@ -119,6 +120,6 @@ I'm particularly interested in **Agentic AI, LLM integrations, developer tools, 
 
 ### 🤝 Let's Connect
 
-I'm always interested in meaningful projects, emerging technologies, and exchanging ideas with other developers and AI enthusiasts.
+I'm always interested in meaningful AI projects, emerging technologies, and exchanging ideas with people building practical AI solutions.
 
-Feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/thibaut-milville/)!
+Feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/thibaut-milville/) or reach out by [email](mailto:tmilville.pro@gmail.com)!
