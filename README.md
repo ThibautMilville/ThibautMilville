@@ -13,7 +13,7 @@
 <a href="https://www.linkedin.com/in/thibaut-milville/">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
-<a href="https://t.me/YOUR_TELEGRAM_USERNAME">
+<a href="https://t.me/Thybow">
   <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
 </a>
 <a href="mailto:tmilville.pro@gmail.com">
